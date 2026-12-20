@@ -1,0 +1,6 @@
+sieve_ms 490.0
+matmul_ms 26.7
+mandelbrot_ms 175.1
+sieve_primes 3001134
+matmul_sum 339750829.000
+mandelbrot_inside 208533

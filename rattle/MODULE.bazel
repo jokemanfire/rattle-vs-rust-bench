@@ -1,0 +1,7 @@
+"""Standalone module that builds the Rattle benchmark against a local Rattle checkout."""
+
+bazel_dep(name = "rattle")
+local_path_override(
+    module_name = "rattle",
+    path = "/data/build/rattle/rattle",  # change to your Rattle checkout's rattle/ folder
+)
